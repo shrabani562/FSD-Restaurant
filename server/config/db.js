@@ -4,28 +4,38 @@ let memoryServer = null;
 
 /**
  * Connects Mongoose to MongoDB Atlas (via MONGODB_URI).
- * Optionally starts an in-memory MongoDB server when USE_IN_MEMORY_DB=true
- * for local offline evaluation/testing without Atlas credentials.
+ * If MONGODB_URI is not configured (e.g. fresh GitHub clone without server/.env)
+ * or USE_IN_MEMORY_DB=true, starts a local MongoDB instance automatically
+ * so `npm install && npm start` always works out of the box.
  */
 async function connectDB() {
   const useInMemory = process.env.USE_IN_MEMORY_DB === 'true';
   let uri = process.env.MONGODB_URI;
+  const isMissingOrPlaceholder = !uri || uri.includes('<username>') || uri.includes('<db_password>');
 
-  if (useInMemory || !uri || uri.includes('<username>')) {
-    if (!useInMemory) {
-      throw new Error(
-        'MONGODB_URI is missing or still contains placeholder values. Configure your MongoDB Atlas URI in .env (or set USE_IN_MEMORY_DB=true for offline demo mode).'
-      );
-    }
+  if (useInMemory || isMissingOrPlaceholder) {
     const { MongoMemoryServer } = require('mongodb-memory-server');
     memoryServer = await MongoMemoryServer.create();
     uri = memoryServer.getUri();
-    console.log('[DB] Using local in-memory MongoDB instance for offline demo/testing.');
+    if (isMissingOrPlaceholder && !useInMemory) {
+      console.log('[DB] No MONGODB_URI found in server/.env — started built-in local MongoDB so the app runs immediately.');
+      console.log('[DB] To connect to MongoDB Atlas instead, copy server/.env.example to server/.env and set MONGODB_URI.');
+    } else {
+      console.log('[DB] Using local in-memory MongoDB instance.');
+    }
   }
 
-  await mongoose.connect(uri, {
-    serverSelectionTimeoutMS: 10000
-  });
+  try {
+    await mongoose.connect(uri, {
+      serverSelectionTimeoutMS: 10000
+    });
+  } catch (err) {
+    if (!useInMemory && !isMissingOrPlaceholder) {
+      console.error('[DB] Failed to connect to MongoDB Atlas:', err.message);
+      console.error('[DB] Tip: Check your Atlas Network Access IP whitelist (allow 0.0.0.0/0 for college/other laptops) and credentials in server/.env.');
+    }
+    throw err;
+  }
 
   console.log(`[DB] Connected to MongoDB: ${mongoose.connection.name}`);
   return mongoose.connection;

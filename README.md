@@ -57,35 +57,33 @@ FSD-Restaurant/
 
 ---
 
-## Setup & Running with MongoDB Atlas
+## Quick Start (Any Laptop After Cloning from GitHub)
 
-1. **Install backend dependencies** (either from root or inside `server/`):
+1. **Install dependencies** (installs `server/` dependencies automatically via `postinstall`):
    ```bash
-   npm run install:server
-   # or: cd server && npm install
+   npm install
    ```
 
-2. **Configure MongoDB Atlas**:
+2. **Start the application right away**:
+   ```bash
+   npm start
+   ```
+   Open **`http://localhost:5050`** in your browser.
+   - If `server/.env` is not present yet, the server automatically starts a built-in local MongoDB instance and seeds all menu items, accounts, and sample data so the project runs immediately.
+
+3. **Connect to MongoDB Atlas (Recommended for persistent cloud storage)**:
    Copy `server/.env.example` to `server/.env`:
    ```bash
    cp server/.env.example server/.env
    ```
-   Edit `server/.env` and paste your MongoDB Atlas connection string into `MONGODB_URI`:
+   Edit `server/.env` and set your MongoDB Atlas connection string (remember to URL-encode special characters like `@` as `%40` in passwords):
    ```env
    MONGODB_URI=mongodb+srv://<username>:<password>@<cluster-url>/shrabanis_cafe?retryWrites=true&w=majority
-   PORT=5000
+   PORT=5050
    JWT_SECRET=your_secret_key
    USE_IN_MEMORY_DB=false
    ```
-
-3. **Start the server**:
-   ```bash
-   npm start
-   # or: cd server && npm start
-   ```
-   Open `http://localhost:5000` in your browser.
-
-> **Offline / Quick Demo Mode**: If you want to preview the app locally without configuring Atlas first, set `USE_IN_MEMORY_DB=true` in `server/.env` and run `npm start`.
+   > **College / Multi-Laptop Tip**: In MongoDB Atlas → **Network Access**, add `0.0.0.0/0` (or the new laptop's IP) so the laptop can reach the Atlas cluster from any Wi-Fi network.
 
 ---
 
