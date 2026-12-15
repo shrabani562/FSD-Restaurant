@@ -1,0 +1,12 @@
+{
+  "name": "shrabanis-cafe-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shrabani's Cafe workspace (client: AngularJS + Bootstrap, server: Node.js + Express + MongoDB Atlas)",
+  "scripts": {
+    "install:server": "npm --prefix server install",
+    "start": "npm --prefix server start",
+    "dev": "npm --prefix server run dev",
+    "test": "npm --prefix server test"
+  }
+}
