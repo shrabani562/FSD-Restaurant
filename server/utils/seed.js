@@ -13,7 +13,8 @@ const KOLKATA_MENU_SEED = [
     price: 75,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Mild'
+    spiceLevel: 'Mild',
+    image: '/assets/images/food/kullad-masala-chai.jpg'
   },
   {
     name: 'Darjeeling First Flush Pot',
@@ -23,7 +24,8 @@ const KOLKATA_MENU_SEED = [
     price: 140,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Mild'
+    spiceLevel: 'Mild',
+    image: '/assets/images/food/darjeeling-first-flush-pot.jpg'
   },
   {
     name: 'Gondhoraj Lebu Iced Tea',
@@ -33,7 +35,8 @@ const KOLKATA_MENU_SEED = [
     price: 135,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Mild'
+    spiceLevel: 'Mild',
+    image: '/assets/images/food/gondhoraj-lebu-iced-tea.jpg'
   },
   {
     name: 'Madras Brass Filter Kaapi',
@@ -43,7 +46,8 @@ const KOLKATA_MENU_SEED = [
     price: 110,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Mild'
+    spiceLevel: 'Mild',
+    image: '/assets/images/food/madras-brass-filter-kaapi.jpg'
   },
   {
     name: 'Nolen Gur Cold Brew',
@@ -53,7 +57,8 @@ const KOLKATA_MENU_SEED = [
     price: 185,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Sweet'
+    spiceLevel: 'Sweet',
+    image: '/assets/images/food/nolen-gur-cold-brew.jpg'
   },
 
   // Kolkata Bites & Toasties
@@ -65,7 +70,8 @@ const KOLKATA_MENU_SEED = [
     price: 260,
     isVeg: false,
     isBestseller: true,
-    spiceLevel: 'Medium'
+    spiceLevel: 'Medium',
+    image: '/assets/images/food/gondhoraj-chicken-cutlet.jpg'
   },
   {
     name: 'Bhetki Fish Kabiraji',
@@ -75,7 +81,8 @@ const KOLKATA_MENU_SEED = [
     price: 340,
     isVeg: false,
     isBestseller: true,
-    spiceLevel: 'Kolkata Classic'
+    spiceLevel: 'Kolkata Classic',
+    image: '/assets/images/food/bhetki-fish-kabiraji.jpg'
   },
   {
     name: 'Kasundi Paneer Tikka Toastie',
@@ -85,7 +92,8 @@ const KOLKATA_MENU_SEED = [
     price: 220,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Medium'
+    spiceLevel: 'Medium',
+    image: '/assets/images/food/kasundi-paneer-tikka-toastie.jpg'
   },
   {
     name: 'Aloo Posto Croquettes',
@@ -95,7 +103,8 @@ const KOLKATA_MENU_SEED = [
     price: 195,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Mild'
+    spiceLevel: 'Mild',
+    image: '/assets/images/food/aloo-posto-croquettes.jpg'
   },
   {
     name: 'Ballygunge Keema Ghugni & Pav',
@@ -105,7 +114,8 @@ const KOLKATA_MENU_SEED = [
     price: 245,
     isVeg: false,
     isBestseller: false,
-    spiceLevel: 'Kolkata Classic'
+    spiceLevel: 'Kolkata Classic',
+    image: '/assets/images/food/ballygunge-keema-ghugni-pav.jpg'
   },
   {
     name: 'Chilli Cheese Beguni Bruschetta',
@@ -115,7 +125,8 @@ const KOLKATA_MENU_SEED = [
     price: 175,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Medium'
+    spiceLevel: 'Medium',
+    image: '/assets/images/food/chilli-cheese-beguni-bruschetta.jpg'
   },
 
   // Hearty Mains & Bowls
@@ -127,7 +138,8 @@ const KOLKATA_MENU_SEED = [
     price: 420,
     isVeg: false,
     isBestseller: true,
-    spiceLevel: 'Kolkata Classic'
+    spiceLevel: 'Kolkata Classic',
+    image: '/assets/images/food/kosha-mangsho-luchi.jpg'
   },
   {
     name: 'Chholar Dal & Radha Ballavi',
@@ -137,7 +149,8 @@ const KOLKATA_MENU_SEED = [
     price: 210,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Mild'
+    spiceLevel: 'Mild',
+    image: '/assets/images/food/chholar-dal-radha-ballavi.jpg'
   },
   {
     name: 'Dakbungalow Chicken & Gobindobhog Rice',
@@ -147,7 +160,8 @@ const KOLKATA_MENU_SEED = [
     price: 380,
     isVeg: false,
     isBestseller: false,
-    spiceLevel: 'Kolkata Classic'
+    spiceLevel: 'Kolkata Classic',
+    image: '/assets/images/food/dakbungalow-chicken-rice.jpg'
   },
   {
     name: 'Kolkata Royal Chicken Biryani',
@@ -157,7 +171,8 @@ const KOLKATA_MENU_SEED = [
     price: 360,
     isVeg: false,
     isBestseller: true,
-    spiceLevel: 'Medium'
+    spiceLevel: 'Medium',
+    image: '/assets/images/food/kolkata-royal-chicken-biryani.jpg'
   },
   {
     name: 'Darjeeling Veg Thukpa Bowl',
@@ -167,7 +182,8 @@ const KOLKATA_MENU_SEED = [
     price: 265,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Medium'
+    spiceLevel: 'Medium',
+    image: '/assets/images/food/darjeeling-veg-thukpa.jpg'
   },
 
   // Mishti & Bakery
@@ -179,7 +195,8 @@ const KOLKATA_MENU_SEED = [
     price: 240,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Sweet'
+    spiceLevel: 'Sweet',
+    image: '/assets/images/food/nolen-gur-baked-cheesecake.jpg'
   },
   {
     name: 'Baked Rosogolla Tart',
@@ -189,7 +206,8 @@ const KOLKATA_MENU_SEED = [
     price: 185,
     isVeg: true,
     isBestseller: true,
-    spiceLevel: 'Sweet'
+    spiceLevel: 'Sweet',
+    image: '/assets/images/food/baked-rosogolla-tart.jpg'
   },
   {
     name: 'Mishti Doi Panna Cotta',
@@ -199,7 +217,8 @@ const KOLKATA_MENU_SEED = [
     price: 195,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Sweet'
+    spiceLevel: 'Sweet',
+    image: '/assets/images/food/mishti-doi-panna-cotta.jpg'
   },
   {
     name: 'Park Street Chocolate Rum Ball (Eggless)',
@@ -209,7 +228,8 @@ const KOLKATA_MENU_SEED = [
     price: 150,
     isVeg: true,
     isBestseller: false,
-    spiceLevel: 'Sweet'
+    spiceLevel: 'Sweet',
+    image: '/assets/images/food/chocolate-rum-ball.jpg'
   }
 ];
 
@@ -248,6 +268,21 @@ async function seedDatabase() {
     menuItems = await MenuItem.insertMany(KOLKATA_MENU_SEED);
     console.log(`[Seed] Inserted ${menuItems.length} authentic Kolkata cafe menu items.`);
   } else {
+    // Backfill food images for pre-existing seeded menu items missing an image
+    const imageByName = new Map(KOLKATA_MENU_SEED.map((item) => [item.name, item.image]));
+    const existing = await MenuItem.find();
+    const bulkOps = existing
+      .filter((doc) => !doc.image && imageByName.has(doc.name))
+      .map((doc) => ({
+        updateOne: {
+          filter: { _id: doc._id },
+          update: { $set: { image: imageByName.get(doc.name) } }
+        }
+      }));
+    if (bulkOps.length > 0) {
+      await MenuItem.bulkWrite(bulkOps);
+      console.log(`[Seed] Updated ${bulkOps.length} existing menu items with food photos.`);
+    }
     menuItems = await MenuItem.find();
   }
 

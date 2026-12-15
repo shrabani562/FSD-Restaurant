@@ -173,7 +173,8 @@
           name: item.name,
           price: item.price,
           quantity: 1,
-          isVeg: item.isVeg
+          isVeg: item.isVeg,
+          image: $scope.getMenuImage(item)
         });
       };
 

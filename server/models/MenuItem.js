@@ -45,6 +45,11 @@ const menuItemSchema = new mongoose.Schema(
       enum: ['Mild', 'Medium', 'Kolkata Classic', 'Sweet'],
       default: 'Mild'
     },
+    image: {
+      type: String,
+      trim: true,
+      default: ''
+    },
     available: {
       type: Boolean,
       default: true

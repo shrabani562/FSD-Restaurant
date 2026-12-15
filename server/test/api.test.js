@@ -89,6 +89,7 @@ test('3. Menu items load with Indian cafe dishes and INR pricing', async () => {
   const res = await api('/api/menu');
   assert.equal(res.status, 200);
   assert.ok(res.data.items.length >= 15);
+  assert.ok(res.data.items.every((item) => item.image && item.image.startsWith('/assets/images/food/')));
   menuItems = res.data.items;
 });
 

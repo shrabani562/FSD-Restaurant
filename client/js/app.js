@@ -121,6 +121,19 @@
       $scope.goHome = function () {
         $scope.$broadcast('cafe:goHome');
       };
+
+      var CATEGORY_FALLBACK_IMAGES = {
+        'Cha & Filter Kaapi': '/assets/images/food/kullad-masala-chai.jpg',
+        'Kolkata Bites & Toasties': '/assets/images/food/gondhoraj-chicken-cutlet.jpg',
+        'Hearty Mains & Bowls': '/assets/images/food/kosha-mangsho-luchi.jpg',
+        'Mishti & Bakery': '/assets/images/food/nolen-gur-baked-cheesecake.jpg'
+      };
+
+      $scope.getMenuImage = function (item) {
+        if (!item) return CATEGORY_FALLBACK_IMAGES['Cha & Filter Kaapi'];
+        if (item.image && item.image.trim()) return item.image.trim();
+        return CATEGORY_FALLBACK_IMAGES[item.category] || CATEGORY_FALLBACK_IMAGES['Cha & Filter Kaapi'];
+      };
     }
   ]);
 })();

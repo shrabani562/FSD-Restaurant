@@ -25,6 +25,7 @@
         category: 'Kolkata Bites & Toasties',
         price: 180,
         description: '',
+        image: '',
         isVeg: true,
         isBestseller: false
       };
@@ -233,6 +234,7 @@
               category: 'Kolkata Bites & Toasties',
               price: 180,
               description: '',
+              image: '',
               isVeg: true,
               isBestseller: false
             };

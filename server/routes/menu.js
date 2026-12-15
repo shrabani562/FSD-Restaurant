@@ -24,7 +24,7 @@ router.get('/', async (req, res) => {
 // POST /api/menu (Admin: add new dish/beverage)
 router.post('/', protect, adminOnly, async (req, res) => {
   try {
-    const { name, bengaliTag, category, description, price, isVeg, isBestseller, spiceLevel, available } = req.body;
+    const { name, bengaliTag, category, description, price, isVeg, isBestseller, spiceLevel, image, available } = req.body;
     const item = await MenuItem.create({
       name,
       bengaliTag: bengaliTag || '',
@@ -34,6 +34,7 @@ router.post('/', protect, adminOnly, async (req, res) => {
       isVeg: isVeg !== undefined ? Boolean(isVeg) : true,
       isBestseller: Boolean(isBestseller),
       spiceLevel: spiceLevel || 'Mild',
+      image: image ? String(image).trim() : '',
       available: available !== undefined ? Boolean(available) : true
     });
     res.status(201).json({ message: `${item.name} added to menu.`, item });
